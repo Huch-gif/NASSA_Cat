@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+
+# IDE
+.idea/
+
+# Local config
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
